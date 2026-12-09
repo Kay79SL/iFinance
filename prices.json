@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-08T07:24:11.051193+00:00",
-  "updated_date": "2026-12-08",
+  "updated_at": "2026-12-09T06:24:23.713566+00:00",
+  "updated_date": "2026-12-09",
   "source": "Yahoo Finance via yfinance",
   "prices": {
     "ABBV": {
       "ticker": "ABBV",
-      "price": 289.37,
-      "previous_close": 289.55,
-      "change": -0.18,
-      "change_pct": -0.0622,
+      "price": 290.91,
+      "previous_close": 289.37,
+      "change": 1.54,
+      "change_pct": 0.5322,
       "currency": "USD"
     },
     "LLY": {
       "ticker": "LLY",
-      "price": 1428.54,
-      "previous_close": 1424.0699,
-      "change": 4.4701,
-      "change_pct": 0.3139,
+      "price": 1424.1,
+      "previous_close": 1428.54,
+      "change": -4.4401,
+      "change_pct": -0.3108,
       "currency": "USD"
     },
     "ABT": {
       "ticker": "ABT",
-      "price": 106.47,
-      "previous_close": 103.81,
-      "change": 2.66,
-      "change_pct": 2.5624,
+      "price": 107.67,
+      "previous_close": 106.47,
+      "change": 1.2,
+      "change_pct": 1.1271,
       "currency": "USD"
     }
   }
